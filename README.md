@@ -14,37 +14,44 @@ I'm a third-year Engineering Science student at **Simon Fraser University**. I e
 
 ## Featured Projects
 
-### HUSS: Self-Balancing Person-Following Robot
-**C · BeagleY-AI · Embedded Linux**
+### [HUSS: Self-Balancing Person-Following Robot](https://github.com/BhavanThandi/ENSC-351-Project)
+**C · BeagleY-AI · Embedded Linux · libwebsockets**
 
-- Five-person ENSC 351 team project: a two-wheeled robot that balances itself and follows a person wearing an AprilTag
-- My part: the web page and video streaming, with live video and clickable detection boxes in the browser
+- Five-person ENSC 351 team project: a two-wheeled robot that balances itself and follows a person wearing an AprilTag at a set distance
+- My part: the web and streaming module, serving a page with live video and detection boxes over a WebSocket
+- Added click-to-switch targeting and Follow, Manual and Stop modes, protected by a control token
 
 ### Elevator Control System
 **VHDL · FSM · FPGA**
 
-- Designed an elevator controller with finite-state-machine logic and directional scheduling
-- Verified it in simulation and implemented it on an FPGA board
+- Elevator controller built around a finite-state machine that manages floor requests and movement
+- Directional scheduling decides the order in which requests are served
+- Verified in simulation, then implemented on an FPGA board to validate it in hardware
 
 ### Interplanetary Alliance Recruitment System
 **C++ · OOP · Linked Lists**
 
-- Built a record management system with insertion, deletion, search and merge operations
-
-### Automated LEGO Sorter
-**Arduino · Sensing · Embedded Control**
-
-- Team project that sorts LEGO pieces by colour and size
+- Object-oriented program that organizes and manages applicant records
+- Linked-list storage built to support insertion, deletion, search and merge operations
 
 ### Foldable Bike Design
 **SolidWorks · Engineering Drawings**
 
-- Compact foldable bike model with assembly mates and dimensioned drawings
+- Seven-person ENSC 204 team design of a folding frame for urban commuters
+- Compared mid-frame rotation, wheel-pivot and rod-hinge mechanisms
+- Parts modelled in SolidWorks with dimensioned drawings, plus a physical prototype to test the fold
+
+### Automated LEGO Sorter
+**Arduino · Sensing · Embedded Control**
+
+- Team project that automatically sorts LEGO pieces by colour and size
+- Combines sensing, embedded control logic and mechanical sorting in one system
 
 ### Electronic Dice Circuit
 **PCB Assembly · Soldering · Testing**
 
-- Soldered SMD and through-hole components and tested connections with a multimeter
+- Assembled and soldered SMD and through-hole components onto a PCB
+- Read the schematics and checked circuit connections with a digital multimeter
 
 ## Tech Stack
 
