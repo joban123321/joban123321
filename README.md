@@ -21,6 +21,13 @@ I'm a third-year Computer Engineering student at **Simon Fraser University**. I 
 - My part: the web and streaming module, serving a page with live video and detection boxes over a WebSocket
 - Added click-to-switch targeting and Follow, Manual and Stop modes, protected by a control token
 
+### RISC-V CPU Pipeline Simulator
+**C · RISC-V Assembly · Linux · Bash**
+
+- Cycle-accurate, five-stage RISC-V processor simulator with hazard detection, data forwarding, stalling and flushing
+- Configurable cache simulation and dynamic branch prediction, built as part of a team, reaching a 95% cache hit rate and 7.15× simulated speedup on a vector cross-product benchmark
+- Validated with automated regression testing and comparison against reference execution traces
+
 ### Elevator Control System
 **VHDL · FSM · FPGA**
 
@@ -61,6 +68,8 @@ I'm a third-year Computer Engineering student at **Simon Fraser University**. I 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge)
+![RISC-V](https://img.shields.io/badge/RISC--V_Assembly-283272?style=for-the-badge&logo=riscv)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![VHDL](https://img.shields.io/badge/VHDL-6e4a7e?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
 
