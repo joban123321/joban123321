@@ -1,5 +1,5 @@
 <h1 align="center">Joban Gill</h1>
-<h3 align="center">SFU Engineering Science Student</h3>
+<h3 align="center">SFU Computer Engineering Student</h3>
 
 <p align="center">
   <a href="mailto:jsg56@sfu.ca"><img src="https://img.shields.io/badge/Email-jsg56%40sfu.ca-1f6feb?style=for-the-badge" alt="Email"></a>
@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm a third-year Engineering Science student at **Simon Fraser University**. I enjoy projects where hardware and software meet, from digital logic and circuit assembly to embedded C and web interfaces.
+I'm a third-year Computer Engineering student at **Simon Fraser University**. I enjoy projects where hardware and software meet, from digital logic and circuit assembly to embedded C and web interfaces.
 
 ## Featured Projects
 
