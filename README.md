@@ -14,7 +14,7 @@ I'm a third-year Computer Engineering student at **Simon Fraser University**. I 
 
 ## Featured Projects
 
-### [HUSS: Self-Balancing Person-Following Robot](https://github.com/BhavanThandi/ENSC-351-Project)
+### [HUSS: Self-Balancing Person-Following Robot](https://github.com/joban123321/ENSC-351-Project)
 **C · BeagleY-AI · Embedded Linux · libwebsockets**
 
 - Five-person ENSC 351 team project: a two-wheeled robot that balances itself and follows a person wearing an AprilTag at a set distance
